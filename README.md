@@ -2,6 +2,9 @@
 
 Business student moving into **IT and cybersecurity**. I learn by building things and running them at home: Linux, networking, Python and security compliance (GRC).
 
+- 🛠️ Currently learning: Linux, networking, CompTIA A+
+- ✅ Completed OverTheWire Bandit
+
 ## Projects
 
 | Project | What it is | Skills |
